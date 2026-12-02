@@ -1,25 +1,27 @@
 # 🌍 Radha Raman Tours & Travels
 
-Official responsive website for **Radha Raman Tours & Travels** — a full-service global travel agency offering international holiday packages, wildlife safaris, weekend staycations, and custom travel planning.
+> **Your journey, *devotedly* planned.** — Booked by people, not a bot.
+
+Official web platform for **Radha Raman Tours & Travels**, a Nairobi-based full-service travel agency with 10+ years of experience arranging domestic and international flights, curated Kenyan safaris, beach getaways, hotel reservations, visa assistance, and travel insurance across 100+ destinations worldwide.
 
 🔗 **Live Website:** [radharamantoursandtravels.com](https://radharamantoursandtravels.com)
 
 ---
 
-## ✨ Key Features
+## ✨ What This Site Does
 
-- **Global & Regional Packages:** Dedicated showcases for international destinations, East African safaris, and local staycations.
-- **Responsive Multi-Page Layout:** Optimized for seamless browsing across mobile phones, tablets, and desktop screens.
-- **Travel Inquiry & Booking Flow:** Clear call-to-action sections allowing travelers to request quotes and custom itineraries.
-- **Fast & Secure Delivery:** Configured with continuous deployment, global CDN caching, and automatic HTTPS/SSL encryption.
+- **Service Showcase:** Highlights core offerings including Flight Bookings, Game Drives & Safaris, Hotel Reservations, Visa Assistance, Custom Travel Packages, and Travel Insurance.
+- **Featured Destinations & Indicative Pricing:** Displays popular packages from Nairobi (Maasai Mara, Diani Beach, Zanzibar, Dubai, London, and India) with clear starting rates.
+- **Human-First Booking Flow:** Direct WhatsApp (`@rrt_travels_ltd`), phone, and email CTAs so travelers talk straight to a real travel advisor—no ticket queues or bots.
+- **Responsive & Theme-Ready:** Clean, mobile-friendly layout featuring a dark/light mode toggle and smooth section navigation.
 
 ---
 
-## 🛠️ Tech Stack & Infrastructure
+## 🛠️ Tech Stack
 
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Hosting & CI/CD:** [Netlify](https://netlify.com) (automated builds on every push to `main`)
-- **Domain & DNS:** Custom `.com` domain routed via Netlify DNS with Let's Encrypt SSL
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript (`index.html`)
+- **Hosting & CI/CD:** [Netlify](https://netlify.com) (`netlify.toml`) with automatic builds on push to `main`
+- **Domain & SSL:** Custom `.com` domain managed via Netlify DNS with automatic HTTPS
 
 ---
 
@@ -27,30 +29,47 @@ Official responsive website for **Radha Raman Tours & Travels** — a full-servi
 
 ```text
 radha-raman-travels/
-├── index.html       # Main landing page & multi-page views
-├── netlify.toml     # Netlify build and routing configuration
+├── index.html       # Complete multi-section website (markup, styles, and scripts)
+├── netlify.toml     # Netlify deployment and routing configuration
 └── README.md        # Project documentation
 ```
 
 ---
 
-## 🚀 Local Development
+## 🚀 Setup & How to Run Locally
 
-To run or preview the site locally:
+Because this is a lightweight static web project, you do not need any heavy build tools to run it locally.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com
-   ```
-2. Navigate into the project folder:
-   ```bash
-   cd radha-raman-travels
-   ```
-3. Open `index.html` directly in your browser (or use the **Live Server** extension in VS Code).
+### 1. Clone the Repository
+```bash
+git clone https://github.com
+cd radha-raman-travels
+```
+
+### 2. Environment Configuration (`.env`)
+This static frontend currently requires **zero environment variables** to run out of the box (no private API keys are stored in client-side code). 
+
+If you extend the site with custom form handlers, analytics, or map integrations, create a `.env` file in the root directory (and ensure `.env` is added to `.gitignore`):
+```env
+# Optional: Add third-party keys if extending the project
+NETLIFY_SITE_ID=your_site_id_here
+CONTACT_WEBHOOK_URL=your_webhook_url_here
+```
+
+### 3. Launch the Site
+- **Option A (Quickest):** Double-click `index.html` to open it directly in your browser.
+- **Option B (Recommended for development):** Open the folder in VS Code, right-click `index.html`, and select **Open with Live Server** (or run `npx serve .` in your terminal).
 
 ---
 
-## 👤 Author
+## 🏢 Agency Details
+
+- **Location:** Maruti Heights, 4th Floor, Langata Link Rd, Nairobi, Kenya
+- **Contact:** +254 721 380 830 · `travelsradheradhe@gmail.com` · `@rrt_travels_ltd`
+
+---
+
+## 👤 Built By
 
 **Jamine Muete**
 - GitHub: [@Jyn8140](https://github.com)
